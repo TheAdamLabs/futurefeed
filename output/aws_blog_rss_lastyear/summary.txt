@@ -1,0 +1,273 @@
+Causality graph summary: aws_blog_rss_lastyear
+Nodes: 294  Edges: 19721
+============================================================
+
+=== 2025-04-07 -- top drivers ===
+  score=1.00 mom=0.50  [1p]  Automate security compliance and remediation across organizations
+    -> 'Secure your Express application APIs in ' (w=0.35) | 'Introducing AWS CDK Community Meetings' (w=0.32)
+
+=== 2025-06-16 -- top drivers ===
+  score=1.00 mom=0.50  [1p]  Introducing AWS CDK Community Meetings
+    -> 'AWS .NET Distributed Cache Provider for ' (w=0.29) | 'Open Protocols for Agent Interoperabilit' (w=0.28)
+  score=0.90 mom=0.50  [1p]  Secure your Express application APIs in 5 minutes with Cedar
+    -> 'Open Protocols for Agent Interoperabilit' (w=0.29) | 'AWS .NET Distributed Cache Provider for ' (w=0.24)
+
+=== 2025-06-23 -- top drivers ===
+  score=1.00 mom=0.75  [1p]  Open Protocols for Agent Interoperability Part 2: Authentication 
+    -> 'Open Protocols for Agent Interoperabilit' (w=0.73) | 'Open Protocols for Agent Interoperabilit' (w=0.45)
+
+=== 2025-06-30 -- top drivers ===
+  score=1.00 mom=0.75  [1p]  AWS .NET Distributed Cache Provider for Amazon DynamoDB now Gener
+    -> 'Preview Release of the AWS SDK Java 2.x ' (w=0.39) | 'AWS joins the DocumentDB project to buil' (w=0.24)
+
+=== 2025-07-07 -- top drivers ===
+  score=1.00 mom=0.75  [1p]  Open Protocols for Agent Interoperability Part 3: Strands Agents 
+    -> 'Open Protocols for Agent Interoperabilit' (w=0.62) | 'Introducing Strands Agents 1.0: Producti' (w=0.55)
+
+=== 2025-07-14 -- top drivers ===
+  score=1.00 mom=0.75  [1p]  Introducing Strands Agents 1.0: Production-Ready Multi-Agent Orch
+    -> 'Open Protocols for Agent Interoperabilit' (w=0.42) | 'Strands Agents and the Model-Driven Appr' (w=0.41)
+  score=0.82 mom=0.75  [1p]  Preview Release of the AWS SDK Java 2.x HTTP Client built on Apac
+    -> 'General Availability Release of the Migr' (w=0.31) | 'Open Protocols for Agent Interoperabilit' (w=0.27)
+
+=== 2025-08-04 -- top drivers ===
+  score=1.00 mom=0.75  [1p]  Monitor AWS Backup Vault Lock compliance across your organization
+    -> 'AWS joins the DocumentDB project to buil' (w=0.27) | 'General Availability Release of the Migr' (w=0.17)
+  score=0.62 mom=0.88  [1p]  Powering AI-Driven Security with the Open Cybersecurity Schema Fr
+    -> 'Strands Agents and the Model-Driven Appr' (w=0.22) | 'Open Protocols for Agent Interoperabilit' (w=0.22)
+
+=== 2025-08-18 -- top drivers ===
+  score=1.00 mom=0.75  [1p]  Open Protocols for Agent Interoperability Part 4: Inter-Agent Com
+    -> 'Strands Agents and the Model-Driven Appr' (w=0.35) | 'AWS joins the DocumentDB project to buil' (w=0.34)
+
+=== 2025-08-25 -- top drivers ===
+  score=1.00 mom=0.88  [1p]  AWS joins the DocumentDB project to build interoperable, open sou
+    -> 'General Availability Release of the Migr' (w=0.33) | 'Optimize message delivery to third-party' (w=0.30)
+
+=== 2025-09-08 -- top drivers ===
+  score=1.00 mom=0.88  [1p]  Strands Agents and the Model-Driven Approach
+    -> 'Introducing CLI Agent Orchestrator: Tran' (w=0.34) | 'Introducing Strands Agent SOPs – Natural' (w=0.30)
+
+=== 2025-09-22 -- top drivers ===
+  score=1.00 mom=0.88  [1p]  Optimize message delivery to third-party services using AWS Lambd
+    -> 'Automating server creation with EC2 Imag' (w=0.42) | 'Real-time patient monitoring architectur' (w=0.32)
+  score=0.83 mom=0.88  [1p]  General Availability Release of the Migration Tool for the AWS SD
+    -> 'What’s New in the AWS Deploy Tool for .N' (w=0.43) | 'Automating server creation with EC2 Imag' (w=0.33)
+
+=== 2025-09-29 -- top drivers ===
+  score=1.00 mom=0.88  [1p]  Automating server creation with EC2 Image Builder and AWS Systems
+    -> 'What’s New in the AWS Deploy Tool for .N' (w=0.37) | 'Real-time patient monitoring architectur' (w=0.32)
+
+=== 2025-10-13 -- top drivers ===
+  score=1.00 mom=0.88  [1p]  What’s New in the AWS Deploy Tool for .NET
+    -> 'The Swift AWS Lambda Runtime moves to AW' (w=0.38) | 'Accelerate Region expansion with the AWS' (w=0.31)
+  score=1.00 mom=0.88  [1p]  Real-time patient monitoring architecture on AWS for smart inhale
+    -> 'Accelerate Region expansion with the AWS' (w=0.28) | 'Jupyter Deploy: Create a JupyterLab appl' (w=0.26)
+
+=== 2025-10-20 -- top drivers ===
+  score=1.00 mom=0.88  [1p]  Introducing CLI Agent Orchestrator: Transforming Developer CLI To
+    -> 'Introducing Strands Agent SOPs – Natural' (w=0.42) | 'Open-Sourcing Adaptive Workflows for AI-' (w=0.42)
+
+=== 2025-11-03 -- top drivers ===
+  score=1.00 mom=0.94  [1p]  Accelerate Region expansion with the AWS Knowledge MCP server
+    -> 'Introducing the AWS Infrastructure as Co' (w=0.52) | 'Announcing ml-container-creator for easy' (w=0.38)
+  score=0.90 mom=0.94  [1p]  The Swift AWS Lambda Runtime moves to AWSLabs
+    -> 'Introducing Amazon S3 Transfer Manager f' (w=0.51) | 'Node.js 24 runtime now available in AWS ' (w=0.49)
+  score=0.72 mom=0.94  [1p]  Jupyter Deploy: Create a JupyterLab application with real-time co
+    -> 'Announcing ml-container-creator for easy' (w=0.43) | 'Introducing the AWS Infrastructure as Co' (w=0.29)
+
+=== 2025-11-17 -- top drivers ===
+  score=1.00 mom=0.94  [1p]  Announcing ml-container-creator for easy BYOC on SageMaker
+    -> 'Introducing the AWS Infrastructure as Co' (w=0.48) | 'Open-Sourcing Adaptive Workflows for AI-' (w=0.40)
+  score=0.84 mom=0.94  [1p]  Introducing Amazon S3 Transfer Manager for Swift (Developer Previ
+    -> 'Node.js 24 runtime now available in AWS ' (w=0.37) | 'Introducing the AWS Infrastructure as Co' (w=0.36)
+  score=0.50 mom=0.94  [1p]  Introducing Strands Agent SOPs – Natural Language Workflows for A
+    -> 'Open-Sourcing Adaptive Workflows for AI-' (w=0.45) | 'Orchestrating large-scale document proce' (w=0.39)
+
+=== 2025-11-24 -- top drivers ===
+  score=1.00 mom=0.94  [1p]  Introducing the AWS Infrastructure as Code MCP Server: AI-Powered
+    -> 'Shaping the future of MCP: AWS’s commitm' (w=0.60) | 'Accelerate autonomous incident resolutio' (w=0.46)
+  score=0.80 mom=0.94  [1p]  Automate external system updates for AWS Control Tower account cr
+    -> 'Search and discover governance controls ' (w=0.38) | 'Accelerate autonomous incident resolutio' (w=0.38)
+  score=0.79 mom=0.94  [1p]  The Future of AWS CodeCommit
+    -> 'Resolve and prevent operational incident' (w=0.37) | 'Troubleshoot AWS Tagging Compliance with' (w=0.37)
+  score=0.76 mom=0.94  [1p]  Node.js 24 runtime now available in AWS Lambda
+    -> 'AWS SDK for JavaScript aligns with Node.' (w=0.53) | '.NET 10 runtime now available in AWS Lam' (w=0.35)
+  score=0.74 mom=0.94  [1p]  Secure Amazon Elastic VMware Service (Amazon EVS) with AWS Networ
+    -> 'Shaping the future of MCP: AWS’s commitm' (w=0.31) | 'Automating AWS SDK for Java v1 to v2 Upg' (w=0.30)
+
+=== 2025-12-01 -- top drivers ===
+  score=1.00 mom=0.94  [1p]  Accelerate autonomous incident resolutions using the Datadog MCP 
+    -> 'Resolve and prevent operational incident' (w=0.66) | 'Shaping the future of MCP: AWS’s commitm' (w=0.48)
+
+=== 2025-12-08 -- top drivers ===
+  score=1.00 mom=0.94  [2p]  Resolve and prevent operational incidents with AWS DevOps Agent a
+    -> 'From AI agent prototype to product: Less' (w=0.52) | 'Search and discover governance controls ' (w=0.46)
+  score=0.89 mom=0.94  [2p]  Shaping the future of MCP: AWS’s commitment and vision
+    -> 'Search and discover governance controls ' (w=0.41) | 'From AI agent prototype to product: Less' (w=0.39)
+  score=0.81 mom=0.94  [1p]  Troubleshoot AWS Tagging Compliance with AWS Resource Explorer
+    -> 'Search and discover governance controls ' (w=0.47) | 'Automating AWS SDK for Java v1 to v2 Upg' (w=0.32)
+  score=0.75 mom=0.94  [1p]  She architects: Bringing unique perspectives to innovative soluti
+    -> 'Search and discover governance controls ' (w=0.36) | 'How Kaltura Accelerates CI/CD Using AWS ' (w=0.33)
+  score=0.74 mom=0.94  [1p]  AWS SDK for JavaScript aligns with Node.js release schedule
+    -> 'Automating AWS SDK for Java v1 to v2 Upg' (w=0.44) | '.NET 10 runtime now available in AWS Lam' (w=0.32)
+
+=== 2025-12-15 -- top drivers ===
+  score=1.00 mom=0.94  [1p]  Search and discover governance controls with Control Catalog in A
+    -> 'Automating AWS SDK for Java v1 to v2 Upg' (w=0.42) | 'Deploying custom Terraform to LZA-Manage' (w=0.38)
+  score=0.87 mom=0.94  [1p]  How Kaltura Accelerates CI/CD Using AWS CodeBuild-hosted Runners
+    -> 'How Salesforce migrated from Cluster Aut' (w=0.44) | 'Automating AWS SDK for Java v1 to v2 Upg' (w=0.38)
+  score=0.66 mom=0.94  [1p]  Cedar Joins CNCF as a Sandbox Project
+    -> 'Automating AWS SDK for Java v1 to v2 Upg' (w=0.35) | '.NET 10 runtime now available in AWS Lam' (w=0.34)
+
+=== 2026-01-05 -- top drivers ===
+  score=1.00 mom=0.97  [1p]  Automating AWS SDK for Java v1 to v2 Upgrades with AWS Transform
+    -> 'CLI v1 Maintenance Mode Announcement' (w=0.47) | 'How Salesforce migrated from Cluster Aut' (w=0.46)
+  score=0.61 mom=0.97  [1p]  .NET 10 runtime now available in AWS Lambda
+    -> 'More room to build: serverless services ' (w=0.32) | 'CLI v1 Maintenance Mode Announcement' (w=0.31)
+
+=== 2026-01-12 -- top drivers ===
+  score=1.00 mom=0.97  [2p]  How Salesforce migrated from Cluster Autoscaler to Karpenter acro
+    -> 'Monitoring Amazon EFS KPIs using Amazon ' (w=0.53) | 'Applying Amazon S3 Object Lock at scale ' (w=0.38)
+  score=0.95 mom=0.97  [1p]  From AI agent prototype to product: Lessons from building AWS Dev
+    -> 'Best Practices for Deploying AWS DevOps ' (w=0.56) | 'Using generative AI for proactive IaC co' (w=0.52)
+  score=0.65 mom=0.97  [1p]  CLI v1 Maintenance Mode Announcement
+    -> 'Announcing new output formats in AWS CLI' (w=0.30) | 'Using generative AI for proactive IaC co' (w=0.30)
+  score=0.64 mom=0.97  [1p]  Simplify network segmentation for AWS Outposts racks with multipl
+    -> 'Cross-Region AWS PrivateLink monitoring ' (w=0.34) | 'Innovation sandbox on AWS with real-time' (w=0.26)
+
+=== 2026-01-19 -- top drivers ===
+  score=1.00 mom=0.97  [1p]  Using generative AI for proactive IaC code generation that’s comp
+    -> 'Building a scalable code modernization s' (w=0.44) | 'Innovation sandbox on AWS with real-time' (w=0.43)
+  score=1.00 mom=0.97  [1p]  Monitoring Amazon EFS KPIs using Amazon CloudWatch metrics
+    -> 'Investigating Service Issues with Amazon' (w=0.64) | 'Innovation sandbox on AWS with real-time' (w=0.50)
+  score=0.92 mom=0.97  [1p]  Applying Amazon S3 Object Lock at scale for petabytes of existing
+    -> 'Cross-Region AWS PrivateLink monitoring ' (w=0.43) | 'More room to build: serverless services ' (w=0.43)
+
+=== 2026-01-26 -- top drivers ===
+  score=1.00 mom=0.97  [1p]  Innovation sandbox on AWS with real-time analytics dashboard
+    -> 'Deploying custom Terraform to LZA-Manage' (w=0.57) | 'Building a scalable code modernization s' (w=0.47)
+  score=0.96 mom=0.97  [1p]  AWS CloudFormation 2025 Year In Review
+    -> 'Deploying custom Terraform to LZA-Manage' (w=0.50) | 'Building a scalable code modernization s' (w=0.47)
+  score=0.94 mom=0.97  [2p]  Cross-Region AWS PrivateLink monitoring with Amazon CloudWatch Ne
+    -> 'Deploying custom Terraform to LZA-Manage' (w=0.57) | 'Optimize cost and automate security reme' (w=0.38)
+  score=0.89 mom=0.97  [1p]  More room to build: serverless services now support payloads up t
+    -> 'Mastering millisecond latency and millio' (w=0.52) | 'Building fault-tolerant applications wit' (w=0.48)
+  score=0.84 mom=0.97  [1p]  Best Practices for Deploying AWS DevOps Agent in Production
+    -> 'Deploying custom Terraform to LZA-Manage' (w=0.49) | 'Building a scalable code modernization s' (w=0.45)
+
+=== 2026-02-02 -- top drivers ===
+  score=1.00 mom=0.97  [2p]  Deploying custom Terraform to LZA-Managed Accounts with AFT
+    -> 'Automate Custom CI/CD Pipelines for Land' (w=0.43) | 'Scaling AWS Governance: How Moeve reduce' (w=0.41)
+  score=0.97 mom=0.97  [2p]  Building a scalable code modernization solution with AWS Transfor
+    -> 'Introducing Agent Plugins for AWS' (w=0.53) | 'Optimize agent tool selection using Amaz' (w=0.45)
+  score=0.92 mom=0.97  [1p]  Building fault-tolerant applications with AWS Lambda durable func
+    -> 'Optimizing Compute-Intensive Serverless ' (w=0.39) | 'Introducing Agent Plugins for AWS' (w=0.36)
+  score=0.81 mom=0.97  [1p]  Optimize cost and automate security remediation with AMS Trusted 
+    -> 'Optimize agent tool selection using Amaz' (w=0.35) | 'Introducing Agent Plugins for AWS' (w=0.33)
+  score=0.78 mom=0.97  [1p]  Improve application resiliency with larger and faster Amazon EBS 
+    -> 'Introducing Multipart Download Support f' (w=0.36) | 'Enhancing co-located Kubernetes Pod data' (w=0.35)
+
+=== 2026-02-09 -- top drivers ===
+  score=1.00 mom=0.97  [1p]  Scaling AWS Governance: How Moeve reduced response times with aut
+    -> 'Introducing Agent Plugins for AWS' (w=0.34) | '6,000 AWS accounts, three people, one pl' (w=0.32)
+  score=0.99 mom=0.97  [1p]  Choosing between Amazon ECS Blue/Green Native or AWS CodeDeploy i
+    -> 'Introducing Agent Plugins for AWS' (w=0.40) | 'Standardizing construct properties with ' (w=0.35)
+  score=0.95 mom=0.97  [1p]  Introducing Multipart Download Support for AWS SDK for .NET Trans
+    -> 'Implementing secure file uploads to Amaz' (w=0.47) | 'Automatically decompress files in Amazon' (w=0.45)
+  score=0.83 mom=0.97  [1p]  Optimize agent tool selection using Amazon S3 Vectors and Amazon 
+    -> 'Introducing Agent Plugins for AWS' (w=0.51) | 'Introducing Strands Labs: Get hands-on t' (w=0.37)
+
+=== 2026-02-16 -- top drivers ===
+  score=1.00 mom=0.98  [1p]  Introducing Agent Plugins for AWS
+    -> 'Automate Custom CI/CD Pipelines for Land' (w=0.43) | 'Automate AWS Lambda Runtime Upgrades wit' (w=0.42)
+  score=0.82 mom=0.98  [1p]  Automatically decompress files in Amazon S3 using AWS Step Functi
+    -> 'Implementing secure file uploads to Amaz' (w=0.58) | 'Optimize data management on S3 Tables wi' (w=0.50)
+  score=0.75 mom=0.98  [1p]  AWS Tools Installer V2 Preview
+    -> 'AWS Tools for PowerShell v4 Maintenance ' (w=0.63) | 'Announcing new output formats in AWS CLI' (w=0.46)
+  score=0.73 mom=0.98  [1p]  Enhancing co-located Kubernetes Pod data access with Amazon EBS N
+    -> 'Implementing secure file uploads to Amaz' (w=0.40) | 'Enabling high availability of Amazon EC2' (w=0.40)
+
+=== 2026-02-23 -- top drivers ===
+  score=1.00 mom=0.98  [1p]  Automate Custom CI/CD Pipelines for Landing Zone Accelerator on A
+    -> 'Standardizing construct properties with ' (w=0.47) | 'Automate AWS Lambda Runtime Upgrades wit' (w=0.47)
+  score=0.99 mom=0.98  [2p]  Implementing secure file uploads to Amazon S3 at the edge: Choosi
+    -> 'Bridge legacy and modern applications wi' (w=0.63) | 'Automated malware scanning for Amazon FS' (w=0.48)
+  score=0.93 mom=0.98  [1p]  How Allcargo Global migrated VDI workloads to Amazon FSx for NetA
+    -> 'Bridge legacy and modern applications wi' (w=0.45) | 'Automate AWS Lambda Runtime Upgrades wit' (w=0.37)
+  score=0.93 mom=0.98  [1p]  6,000 AWS accounts, three people, one platform: Lessons learned
+    -> 'The Hidden Price Tag: Uncovering Hidden ' (w=0.43) | 'Automate AWS Lambda Runtime Upgrades wit' (w=0.41)
+  score=0.84 mom=0.98  [1p]  Announcing new output formats in AWS CLI v2
+    -> 'AWS SDK for .NET V3 Maintenance Mode\xa0Ann' (w=0.57) | 'Upgrade AWS CLI from v1 to v2 using upgr' (w=0.50)
+
+=== 2026-03-02 -- top drivers ===
+  score=1.00 mom=0.98  [1p]  Enabling high availability of Amazon EC2 instances on AWS Outpost
+    -> 'How to manage the lifecycle of Amazon Ma' (w=0.48) | 'Automate AWS Systems Manager activation ' (w=0.46)
+  score=0.95 mom=0.98  [1p]  Automate AWS Lambda Runtime Upgrades with AWS Transform custom
+    -> 'Upgrade AWS CLI from v1 to v2 using upgr' (w=0.48) | 'AWS Weekly Roundup: Amazon Connect Healt' (w=0.46)
+  score=0.94 mom=0.98  [1p]  Bridge legacy and modern applications with Amazon S3 Access Point
+    -> 'Automated malware scanning for Amazon FS' (w=0.53) | 'AWS Storage at re:Invent 2025: Every ses' (w=0.50)
+  score=0.94 mom=0.98  [1p]  AWS Weekly Roundup: OpenAI partnership, AWS Elemental Inference, 
+    -> 'AWS Weekly Roundup: Amazon Connect Healt' (w=0.53) | 'AWS Storage at re:Invent 2025: Every ses' (w=0.44)
+  score=0.93 mom=0.98  [2p]  AWS SDK for .NET V3 Maintenance Mode Announcement
+    -> 'Upgrade AWS CLI from v1 to v2 using upgr' (w=0.59) | 'AWS Weekly Roundup: Amazon Connect Healt' (w=0.51)
+
+=== 2026-03-09 -- top drivers ===
+  score=1.00 mom=0.98  [2p]  How to manage the lifecycle of Amazon Machine Images using AMI Li
+    -> 'Our First 2026 AWS Heroes Cohort Is Here' (w=0.59) | 'Essential security controls to prevent u' (w=0.57)
+  score=0.94 mom=0.98  [2p]  AWS Weekly Roundup: Amazon Connect Health, Bedrock AgentCore Poli
+    -> 'Our First 2026 AWS Heroes Cohort Is Here' (w=0.62) | 'AWS Weekly Roundup: NVIDIA Nemotron 3 Su' (w=0.47)
+  score=0.91 mom=0.98  [2p]  AWS Storage at re:Invent 2025: Every session, organized by topic
+    -> 'AWS Weekly Roundup: Amazon S3 turns 20, ' (w=0.69) | 'Our First 2026 AWS Heroes Cohort Is Here' (w=0.55)
+  score=0.87 mom=0.98  [1p]  Automate AWS Systems Manager activation for hybrid-managed node r
+    -> 'Our First 2026 AWS Heroes Cohort Is Here' (w=0.46) | 'Essential security controls to prevent u' (w=0.45)
+  score=0.84 mom=0.98  [1p]  Security is a team sport: AWS at RSAC 2026 Conference
+    -> 'Our First 2026 AWS Heroes Cohort Is Here' (w=0.54) | 'Amazon threat intelligence teams identif' (w=0.54)
+
+=== 2026-03-16 -- top drivers ===
+  score=1.00 mom=0.98  [2p]  Our First 2026 AWS Heroes Cohort Is Here!
+    -> 'AWS positioned highest in execution in t' (w=0.57) | 'Streamlining access to powerful disaster' (w=0.55)
+  score=0.92 mom=0.98  [1p]  AI-powered event response for Amazon EKS
+    -> 'Announcing General Availability of AWS D' (w=0.52) | 'Architecting for agentic AI development ' (w=0.51)
+  score=0.90 mom=0.98  [2p]  AWS Weekly Roundup: Amazon S3 turns 20, Amazon Route 53 Global Re
+    -> 'AWS positioned highest in execution in t' (w=0.53) | 'Automatically scale storage for Amazon R' (w=0.49)
+  score=0.84 mom=0.98  [1p]  Implementing Persistent Storage for AWS Fargate and Amazon EBS
+    -> 'Automatically scale storage for Amazon R' (w=0.56) | 'Streamlining access to powerful disaster' (w=0.41)
+  score=0.82 mom=0.98  [1p]  Synchronizing a Backup on-premises Db2 Server with Amazon RDS for
+    -> 'Automatically scale storage for Amazon R' (w=0.58) | 'Announcing Amazon Aurora PostgreSQL serv' (w=0.44)
+
+=== 2026-03-23 -- top drivers ===
+  score=1.00 mom=0.98  [1p]  Automatically scale storage for Amazon RDS Multi-AZ DB clusters u
+    -> 'Streamlining access to powerful disaster' (w=0.50) | 'Build high-performance apps with AWS Lam' (w=0.47)
+  score=1.00 mom=0.98  [1p]  AWS positioned highest in execution in the latest Gartner Magic Q
+    -> 'Streamlining access to powerful disaster' (w=0.57) | 'Announcing General Availability of AWS D' (w=0.48)
+  score=0.92 mom=0.98  [1p]  AWS Weekly Roundup: NVIDIA Nemotron 3 Super on Amazon Bedrock, No
+    -> 'AWS Weekly Roundup: AWS AI/ML Scholars p' (w=0.52) | 'How to build effective reward functions ' (w=0.47)
+  score=0.88 mom=0.98  [1p]  Architecting for agentic AI development on AWS
+    -> 'Four security principles for agentic AI ' (w=0.60) | 'Announcing General Availability of AWS D' (w=0.58)
+  score=0.88 mom=0.98  [1p]  How Tavily reduced AI search caching costs by 95% with Amazon S3 
+    -> 'Stream live data from Amazon Keyspaces t' (w=0.52) | 'Four security principles for agentic AI ' (w=0.51)
+
+=== 2026-03-30 -- top drivers ===
+  score=1.00 mom=0.99  [3p]  Streamlining access to powerful disaster recovery capabilities of
+    -> 'AWS Deadline Cloud supports monitor crea' (w=0.59) | 'Automating AWS Application Load Balancer' (w=0.57)
+  score=0.86 mom=0.99  [2p]  Announcing AWS Global Accelerator Support in AWS Load Balancer Co
+    -> 'Automating AWS Application Load Balancer' (w=0.58) | 'Amazon EKS managed node groups now suppo' (w=0.54)
+  score=0.86 mom=0.99  [4p]  Announcing General Availability of AWS DevOps Agent
+    -> 'AWS Agent Registry for centralized agent' (w=0.73) | 'Amazon WorkSpaces Advisor now available ' (w=0.66)
+  score=0.85 mom=0.99  [2p]  Build high-performance apps with AWS Lambda Managed Instances
+    -> 'Building Memory-Intensive Apps with AWS ' (w=0.65) | 'AWS Deadline Cloud supports monitor crea' (w=0.51)
+  score=0.83 mom=0.99  [1p]  Stream live data from Amazon Keyspaces to S3 vector for real time
+    -> 'How to build unified JSON search solutio' (w=0.50) | 'Launching S3 Files, making S3 buckets ac' (w=0.46)
+
+=== 2026-04-06 -- top drivers ===
+  score=1.00 mom=0.99  [3p]  Amazon WorkSpaces Advisor now available for AI-powered troublesho
+    -> 'From hours to minutes: How Agentic AI ga' (w=0.66) | 'Troubleshooting environment with AI anal' (w=0.58)
+  score=0.95 mom=0.99  [2p]  AWS Deadline Cloud supports monitor creation in multiple regions
+    -> 'Amazon WorkSpaces Personal and Amazon Wo' (w=0.61) | 'AWS Deadline Cloud announces AI-powered ' (w=0.59)
+  score=0.93 mom=0.99  [1p]  Modernize business intelligence workloads using Amazon Quick
+    -> 'Amazon Redshift introduces key  performa' (w=0.56) | 'Cost-efficient custom text-to-SQL using ' (w=0.53)
+  score=0.92 mom=0.99  [3p]  AWS Agent Registry for centralized agent discovery and governance
+    -> 'From hours to minutes: How Agentic AI ga' (w=0.70) | 'Secure AI agent access patterns to AWS r' (w=0.57)
+  score=0.92 mom=0.99  [2p]  AWS Cost Explorer launches Natural Language Query capabilities po
+    -> 'Introducing granular cost attribution fo' (w=0.53) | 'From hours to minutes: How Agentic AI ga' (w=0.52)
